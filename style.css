@@ -1,1 +1,201 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+/* header area started */
+.header{
+    display: flex;
+    background-color: rgb(4, 4, 98);
+    color: white;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+    padding: 27px;
+}
+
+ul{
+    display: flex;
+    list-style-type: none;
+    gap: 26px;
+    
+        
+
+}
+/* button area started */
+#khan-btn{
+    padding: 10px;
+    font-size: 12x;
+    background-color: orange;
+    border: none;
+    border-radius: 15px;
+    color: white;
+    cursor: pointer;
+
+
+}
+#khan-btn:hover{
+    background-color: black;
+    box-shadow: 3px 4px 5px white;
+    border-top-right-radius: 0;
+
+}
+ul li:hover{
+    text-decoration: overline;
+    cursor: pointer;
+    color: yellow;
+
+}
+/* btn area ended */
+/* main starts here */
+/* hero start here */
+.hero-section{
+    width: 100%;
+    height: 85vh;
+    display: flex;
+    background-image: url(.//images/khan\ \(2\).jpeg);
+    background-size: cover;
+    padding: 40px;
+    /* justify-self: center; */
+
+}
+.hero-inner{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 60%;
+    gap: 20px;
+    justify-content: center;
+}
+.hero-inner>p{
+    color: white;
+    /* padding: 20px; */
+    font-size: 22px;
+  
+}
+.hero-inner>h1{
+    color: white;
+      font-size: 50px;
+      /* padding: 20px; */
+}
+.btn-two{
+    width: 140px;
+    padding: 9px;
+    font-size: 16px;
+    border-radius: 12px;
+    border: none;
+    background-color: rgb(246, 26, 26);
+    color: white;
+    margin-left: -250px;
+    cursor: pointer;
+
+}
+.btn-two:hover{
+    color: white;
+    background-color: blueviolet;
+    border-top-right-radius: 0;
+}
+.our-services{
+  display: flex;
+    width: 100%;
+    height: 70vh;
+    
+}
+.inner-boxes{
+      display: flex;
+      flex-direction: column; 
+    align-items: center;
+    padding: 20px; 
+     width: 100%;
+    height: 40%;
+
+}
+.three-boxes{
+    display: flex;
+    justify-content: space-evenly;
+   
+    gap: 30px;
+}
+.box-1{
+    width: 25%;
+    padding: 50px;
+    box-shadow: 0px 0px 5px black;
+    border-radius: 15px;
+    /* border: 2px solid black; */
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 200px;
+    text-align: center;
+    
+}
+.box-1>h2{
+    font-size: 30px;
+}
+/* about us starts here */
+.about-us{
+    width: 100%;
+    height: 60vh;
+    background-color: #e2d2b5cb;
+    display: flex;
+     align-items: center; 
+    justify-content: space-around; 
+    
+
+}
+
+.jan>h2{
+    font-size: 40px;
+    
+}
+
+.jan>p{
+    font-size: 22px;
+    padding: 20px;
+}
+ .khan-btn{
+    width: 200px;
+    padding: 12px;
+    border: none;
+    border-radius: 15px;
+    font-size: 18px;
+    background-color: orange;
+    color: white;
+    border-top-right-radius: 0;
+    cursor: pointer;
+
+ }
+ .image{
+    border-radius: 12px;
+    
+    box-shadow: 4px 5px 5px black;
+ }
+ .khan-btn:hover{
+    color:white;
+    background-color: black;
+    cursor: pointer;
+
+ }
+ 
+footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    background-color: black;
+    color: white;
+} 
+
+
+
+
+    
+
+
+
+
 
